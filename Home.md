@@ -20,4 +20,4 @@ The content of the binary archive is to be copied into the plugin directory:
      Under windows %HOMEPATH%\.apophysis-j\plugins\apophysis 
      Under linux and mac $HOME/.apophysis/plugins/apophysis 
 
-[[History of Changes]]
+[[History of Changes]]   [[Useful Links]] 
