@@ -19,3 +19,5 @@ Here is a set of 41 plugins already translated from delphi to java : [[plugins|/
 The content of the binary archive is to be copied into the plugin directory:
      Under windows %HOMEPATH%\.apophysis-j\plugins\apophysis 
      Under linux and mac $HOME/.apophysis/plugins/apophysis 
+
+[[History of Changes]]
