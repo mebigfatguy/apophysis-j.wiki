@@ -9,7 +9,7 @@ Due to the way memory is allocated by an executable jar, only images of limited 
 
 Source 
 
-The source is released under the gpl license.
+The source is released under the [[GPL|http://www.gnu.org/licenses/gpl.html]] license.
 
 Plugins 
 
