@@ -13,7 +13,7 @@ Plugins
 
 Apophysis-j supports java plugins. That is, you can write your own java class describing the computation to be done for a given variation, compile it, and make it known by apophysis-j. Download and expand the source archive plugin-src.zip . It contains everything you need to create your own variations, including a set of examples translated from existing delphi plugins. Of course, you need a java developer kit (jdk 1.5 or higher) to be able to compile java programs. 
 
-Here is a set of 41 plugins already translated from delphi to java : [[/plugins/plugin-bin.zip]]
+Here is a set of 41 plugins already translated from delphi to java : [[plugins|/plugins/plugin-bin.zip]]
 The content of the binary archive is to be copied into the plugin directory:
      Under windows %HOMEPATH%\.apophysis-j\plugins\apophysis 
      Under linux and mac $HOME/.apophysis/plugins/apophysis 
