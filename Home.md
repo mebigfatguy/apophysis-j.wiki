@@ -1,4 +1,4 @@
-Welcome to the apophysis-j wiki!
+**Welcome to the apophysis-j wiki!**
 <p align="right"><b>[[Launch Apophysis-J as a web start application|/jnlp/apophysis-j.jnlp]]</b></p>
 
 
@@ -9,11 +9,11 @@ Due to the way memory is allocated by an executable jar, only images of limited 
                                     [[/images/screensmall.jpg]]
 
 
-Source 
+**Source**
 
 The source is released under the [[GPL|http://www.gnu.org/licenses/gpl.html]] license.
 
-Plugins 
+**Plugins**
 
 Apophysis-j supports java plugins. That is, you can write your own java class describing the computation to be done for a given variation, compile it, and make it known by apophysis-j. Use git to clone this repository: **git@github.com:mebigfatguy/apophysis-j.git** to get the source code. It contains everything you need to create your own variations, including a set of examples translated from existing delphi plugins. Of course, you need a java developer kit (jdk 1.5 or higher) to be able to compile java programs. 
 
