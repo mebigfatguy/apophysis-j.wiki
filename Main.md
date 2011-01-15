@@ -1,3 +1,4 @@
+**Welcome to the apophysis j wiki!**
 <p align="right"><b>[[Launch Apophysis-J as a web start application|/jnlp/apophysis-j.jnlp]]</b></p>
 
 
