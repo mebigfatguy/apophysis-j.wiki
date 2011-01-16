@@ -4,7 +4,7 @@ Here is a set of 41 plugins already translated from delphi to java : [[plugins|/
 
 To create a set of plugins for yourself, you will need to create a class that derives from org.apophysis.Variation. Next package it in a jar, and then place it in the plugins directory. This directory can be found here:
 
-The content of the binary archive is to be copied into the plugin directory:
+The jar file is to be copied into the plugin directory:
      Under windows %HOMEPATH%\.apophysis-j\plugins\apophysis 
      Under linux and mac $HOME/.apophysis/plugins/apophysis 
 
