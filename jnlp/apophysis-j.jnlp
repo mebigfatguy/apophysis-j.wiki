@@ -5,7 +5,7 @@
 <jnlp 
   spec="1.0+" 
   codebase="https://github.com/downloads/mebigfatguy/apophysis-j/" 
-  href="apophysis-j.jnlp">
+  href="https://github.com/downloads/mebigfatguy/apophysis-j/apophysis-j.jnlp">
   <information> 
     <title>Apophysis-j</title>
     <vendor>Apophysis-j.org</vendor> 
