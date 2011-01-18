@@ -4,8 +4,8 @@
 <?xml version="1.0" encoding="utf-8"?> 
 <jnlp 
   spec="1.0+" 
-  codebase="https://cloud.github.com/downloads/mebigfatguy/apophysis-j/" 
-  href="https://github.com/mebigfatguy/apophysis-j/wiki/jnlp/apophysis-j.jnlp">
+  codebase="https://github.com/mebigfatguy/apophysis-j/wiki/jnlp/" 
+  href="apophysis-j.jnlp">
   <information> 
     <title>Apophysis-j</title>
     <vendor>Apophysis-j.org</vendor> 
