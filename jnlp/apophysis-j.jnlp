@@ -4,7 +4,7 @@
 <?xml version="1.0" encoding="utf-8"?> 
 <jnlp 
   spec="1.0+" 
-  codebase="https://github.com/mebigfatguy/apophysis-j/wiki/jnlp/" 
+  codebase="https://github.com/downloads/mebigfatguy/apophysis-j/" 
   href="apophysis-j.jnlp">
   <information> 
     <title>Apophysis-j</title>
@@ -17,8 +17,9 @@
       <all-permissions/> 
   </security> 
   <resources> 
-    <j2se version="1.5+" initial-heap-size="800m" max-heap-size="1600m"/>
-    <jar href="apophysis-j-2.8.0.jar"/> 
+    <j2se version="1.7+" initial-heap-size="800m" max-heap-size="1600m"/>
+    <jar href="apophysis-j-2.9.0.jar"/> 
+    <jar href="apophysis-j-plugins-2.9.0.jar"/> 
     <jar href="js.jar"/> 
   </resources> 
   <application-desc main-class="org.apophysis.Apophysis"/> 
